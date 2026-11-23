@@ -324,25 +324,25 @@ function initLazyLoading() {
 }
 
 function initFeatureCards() {
+    // Bug fix: this used to add only "fade-in" (opacity 0) when a card scrolled into view, and nothing
+    // ever added "active", so the cards vanished for good; a click toggle on "active" also hid them.
+    // Now: fade the card in once when it enters the viewport, then stop observing it.
     const features = document.querySelectorAll(".feature-card");
-    if (features.length > 0) {
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("fade-in");
-                    }
-                });
-            },
-            { threshold: 0.1 }
-        );
-        features.forEach((feature) => observer.observe(feature));
-        features.forEach((card) => {
-            card.addEventListener("click", function () {
-                this.classList.toggle("active");
+    if (features.length === 0) return;
+    if (!("IntersectionObserver" in window)) return; // cards simply stay visible
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                const card = entry.target;
+                card.classList.add("fade-in");
+                requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add("active")));
+                observer.unobserve(card);
             });
-        });
-    }
+        },
+        { threshold: 0.1 }
+    );
+    features.forEach((feature) => observer.observe(feature));
 }
 
 function initTestimonials() {
