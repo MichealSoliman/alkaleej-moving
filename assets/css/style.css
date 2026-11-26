@@ -935,3 +935,5 @@ body > footer {
 
 /* ordered lists in content sections (class not in prebuilt Tailwind) */
 .list-decimal{list-style-type:decimal}
+.hover\:border-orange-400:hover{border-color:#fb923c}
+.hover\:text-amber-600:hover{color:#d97706}
