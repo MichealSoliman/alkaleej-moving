@@ -932,3 +932,6 @@ body > footer {
 .to-violet-800{--tw-gradient-to:#5b21b6 var(--tw-gradient-to-position)}
 .to-yellow-600{--tw-gradient-to:#ca8a04 var(--tw-gradient-to-position)}
 .to-yellow-700{--tw-gradient-to:#a16207 var(--tw-gradient-to-position)}
+
+/* ordered lists in content sections (class not in prebuilt Tailwind) */
+.list-decimal{list-style-type:decimal}
