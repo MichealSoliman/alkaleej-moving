@@ -7,12 +7,14 @@ RewriteRule ^(scratch|\.vscode|_seo)(/.*)?$ - [F,L]
 </FilesMatch>
 
 # 301 Redirects for Removed AC Pages (SEO Recovery)
+# AC maintenance / freon services are not offered (only AC dismantling as part of a move) → 410 Gone.
+# Specific paths first: mod_alias applies the first matching Redirect.
+Redirect 410 /ac-services/air-conditioning-maintenance/
+Redirect 410 /ac-services/freon-charging-and-leak-detection/
+Redirect 410 /air-conditioner-cleaning-and-maintenance/
+Redirect 410 /copper-extension-and-freon-charging/
+Redirect 301 /air-conditioner-dismantling-and-installation/ https://alkaleej-moving.com/furniture-disassembly-assembly-riyadh/
 Redirect 301 /ac-services/ https://alkaleej-moving.com/services/
-Redirect 301 /ac-services/air-conditioning-maintenance/ https://alkaleej-moving.com/
-Redirect 301 /ac-services/freon-charging-and-leak-detection/ https://alkaleej-moving.com/
-Redirect 301 /air-conditioner-cleaning-and-maintenance/ https://alkaleej-moving.com/
-Redirect 301 /air-conditioner-dismantling-and-installation/ https://alkaleej-moving.com/ikea-furniture-assembly-in-riyadh/
-Redirect 301 /copper-extension-and-freon-charging/ https://alkaleej-moving.com/
 Redirect 301 /blogs/moving-furniture-with-ac-installation-riyadh/ https://alkaleej-moving.com/furniture-disassembly-assembly-riyadh/
 
 # 410 Gone for Permanently Deleted Pages (No Suitable Alternatives)
