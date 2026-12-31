@@ -4,7 +4,7 @@
   <!-- الرئيسية والصفحات المحورية -->
   <url>
     <loc>https://alkaleej-moving.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://alkaleej-moving.com/areas/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://alkaleej-moving.com/west-riyadh-moving/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -374,7 +374,7 @@
   </url>
   <url>
     <loc>https://alkaleej-moving.com/areas/south-riyadh/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -422,7 +422,25 @@
   </url>
   <url>
     <loc>https://alkaleej-moving.com/areas/hayu-alshifa/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alkaleej-moving.com/areas/hayu-alaziziyah/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alkaleej-moving.com/areas/hayu-alsuwaidi/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alkaleej-moving.com/areas/hayu-dhahrat-laban/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
